@@ -1,0 +1,61 @@
+{
+  "name": "dub-router",
+  "version": "0.1.0",
+  "description": "Lightweight dual-branch video localization router: ElevenLabs Dubbing v2.5 (lossless 4K untouched) for faceless shots, Sync Labs API v2 on talking segments only.",
+  "license": "MIT",
+  "author": "Edi Draghici <draghici.edi@gmail.com>",
+  "homepage": "https://github.com/Edi-d/dub-router",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Edi-d/dub-router.git"
+  },
+  "keywords": [
+    "video-dubbing",
+    "lip-sync",
+    "elevenlabs",
+    "dubbing-v2.5",
+    "sync-labs",
+    "sync-3",
+    "ffmpeg",
+    "video-localization",
+    "ai-video"
+  ],
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "dub-router": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "models/face_detection_yunet_2023mar.onnx",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/cli.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "onnxruntime-node": "^1.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.8.0",
+    "vitest": "^3.1.0"
+  }
+}

@@ -1,0 +1,11 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+.dub-router/
+*.log
+.DS_Store
+tmp/
+out/
